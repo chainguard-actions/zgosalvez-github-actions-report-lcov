@@ -1,6 +1,16 @@
 {
   "owner": "zgosalvez",
   "repo": "github-actions-report-lcov",
-  "version": "",
-  "url": "https://github.com/zgosalvez/github-actions-report-lcov"
+  "version": "v7.2.4",
+  "commit_sha": "2a73236a4b2d358e5a9e98f2bf91029b915bc484",
+  "url": "https://github.com/zgosalvez/github-actions-report-lcov",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/zgosalvez/github-actions-report-lcov/v7.2.4/sha256-b148315b90e32a59d15add4ab4c7cf73f739839f56225b56895e108d3fc8a688.tar.gz",
+    "sha256": "b148315b90e32a59d15add4ab4c7cf73f739839f56225b56895e108d3fc8a688",
+    "size_bytes": 1292309
+  }
 }
